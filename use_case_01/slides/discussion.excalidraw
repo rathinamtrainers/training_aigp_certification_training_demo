@@ -1,0 +1,100 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "DjqQUFbakWJRhjATupmnV",
+      "type": "text",
+      "x": 797,
+      "y": 50.2,
+      "width": 332.9278869628906,
+      "height": 45,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "J7A0tKEPxH3hg0NPY7M3z"
+      ],
+      "frameId": null,
+      "index": "an",
+      "roundness": null,
+      "seed": 111760598,
+      "version": 91,
+      "versionNonce": 1120774038,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1789268869549,
+      "link": null,
+      "locked": false,
+      "text": "AIGP Certification",
+      "fontSize": 36,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "AIGP Certification",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "QFj2U4WJb5XUqroEGaoAw",
+      "type": "line",
+      "x": 796,
+      "y": 91,
+      "width": 331,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "J7A0tKEPxH3hg0NPY7M3z"
+      ],
+      "frameId": null,
+      "index": "ao",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 818569686,
+      "version": 122,
+      "versionNonce": 1763722454,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1789268869549,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          331,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
